@@ -1,0 +1,4 @@
+remote_config:
+  repository: "ten-b-webapp"
+  ref: "main"
+  path: ".coderabbit.yaml"
